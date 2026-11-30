@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "编译当前文件 (C / EGE 自动)",
+            "type": "process",
+            "command": "cmd",
+            "args": [
+                "/c",
+                "E:/ege_ucrt/compile.bat",
+                "${file}"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "detail": "自动判断: .c 用 gcc 编译, .cpp 用 g++ + EGE 编译"
+        }
+    ]
+}
