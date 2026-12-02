@@ -1,4 +1,11 @@
 {
+    "terminal.integrated.profiles.windows": {
+        "PowerShell (UTF-8)": {
+            "source": "PowerShell",
+            "args": ["-NoExit", "-Command", "chcp 65001 | Out-Null"]
+        }
+    },
+    "terminal.integrated.defaultProfile.windows": "PowerShell (UTF-8)",
     "editor.acceptSuggestionOnCommitCharacter": false,
     "editor.quickSuggestionsDelay": 0,
     "editor.quickSuggestions": {
